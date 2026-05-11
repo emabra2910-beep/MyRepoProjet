@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lost and Found</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+   
+
+        <link rel="stylesheet" href="assets/libs/choices.js/public/assets/styles/choices.min.css">
+
+         
+        <link rel="stylesheet" href="assets/libs/swiper/swiper-bundle.min.css">
+
+        <link rel="stylesheet" href="assets/css/icons.css" />
+        <link rel="stylesheet" href="assets/css/tailwind.css" />
+        <link rel="shortcut icon" href="assets/images/favicon.ico" />
+        
+        <!-- Inter Font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,400&display=swap" rel="stylesheet">
+
+        <style>
+            /* =============================================
+               VIVID MODERN DESIGN SYSTEM — LostAndFound
+            ============================================= */
+
+            :root {
+                /* Color Palette */
+                --primary:       #6366f1;   /* Indigo */
+                --primary-dark:  #4f46e5;
+                --primary-light: #818cf8;
+                --violet:        #8b5cf6;
+                --emerald:       #10b981;
+                --rose:          #f43f5e;
+                --amber:         #f59e0b;
+
+                /* Backgrounds */
+                --bg-base:       #f5f3ff;   /* Very light indigo tint */
+                --bg-card:       rgba(255,255,255,0.85);
+                --bg-glass:      rgba(255,255,255,0.6);
+
+                /* Text */
+                --text-primary:  #1e1b4b;   /* Indigo-950 */
+                --text-secondary:#4338ca;
+                --text-muted:    #6b7280;
+
+                /* Borders */
+                --border:        rgba(99, 102, 241, 0.15);
+                --border-strong: rgba(99, 102, 241, 0.3);
+
+                /* 3D Shadow System */
+                --shadow-xs:  0 1px 2px rgba(99,102,241,0.08);
+                --shadow-sm:  0 2px 8px rgba(99,102,241,0.12), 0 1px 2px rgba(0,0,0,0.04);
+                --shadow-md:  0 4px 16px rgba(99,102,241,0.15), 0 2px 4px rgba(0,0,0,0.06), inset 0 1px 0 rgba(255,255,255,0.8);
+                --shadow-lg:  0 8px 32px rgba(99,102,241,0.18), 0 4px 8px rgba(0,0,0,0.08), inset 0 1px 0 rgba(255,255,255,0.9);
+                --shadow-xl:  0 16px 48px rgba(99,102,241,0.22), 0 8px 16px rgba(0,0,0,0.1),  inset 0 1px 0 rgba(255,255,255,1);
+                --shadow-glow:0 0 0 1px rgba(99,102,241,0.15), 0 8px 40px rgba(99,102,241,0.25);
+
+                /* Button Shadows */
+                --btn-shadow:     0 4px 14px rgba(99,102,241,0.4);
+                --btn-shadow-hover:0 8px 25px rgba(99,102,241,0.5);
+            }
+
+            * { box-sizing: border-box; margin: 0; padding: 0; }
+
+            body {
+                font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+                background-color: var(--bg-base);
+                color: var(--text-primary);
+                font-size: 14px;
+                line-height: 1.6;
+                -webkit-font-smoothing: antialiased;
+                min-height: 100vh;
+            }
+
+            /* === UTILITY: GLASS CARD === */
+            .glass {
+                background: var(--bg-glass);
+                backdrop-filter: blur(20px);
+                -webkit-backdrop-filter: blur(20px);
+                border: 1px solid rgba(255,255,255,0.7);
+                box-shadow: var(--shadow-md);
+            }
+
+            /* === UTILITY: VIVID CARD === */
+            .card-vivid {
+                background: white;
+                border: 1px solid var(--border);
+                box-shadow: var(--shadow-md);
+                transition: transform 0.2s ease, box-shadow 0.2s ease;
+            }
+            .card-vivid:hover {
+                transform: translateY(-3px);
+                box-shadow: var(--shadow-xl);
+            }
+
+            /* === UTILITY: PRIMARY BUTTON === */
+            .btn-primary {
+                background: linear-gradient(135deg, var(--primary) 0%, var(--violet) 100%);
+                color: white;
+                border: none;
+                box-shadow: var(--btn-shadow);
+                transition: all 0.2s ease;
+                position: relative;
+                overflow: hidden;
+            }
+            .btn-primary::before {
+                content: '';
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(135deg, rgba(255,255,255,0.15) 0%, transparent 50%);
+                pointer-events: none;
+            }
+            .btn-primary:hover {
+                transform: translateY(-2px);
+                box-shadow: var(--btn-shadow-hover);
+            }
+            .btn-primary:active { transform: translateY(0); }
+
+            /* === UTILITY: GHOST BUTTON === */
+            .btn-ghost {
+                background: rgba(255,255,255,0.8);
+                border: 1px solid var(--border-strong);
+                color: var(--text-primary);
+                box-shadow: var(--shadow-xs);
+                backdrop-filter: blur(8px);
+                transition: all 0.2s ease;
+            }
+            .btn-ghost:hover {
+                background: white;
+                box-shadow: var(--shadow-sm);
+                transform: translateY(-1px);
+            }
+
+            /* === UTILITY: FORM INPUT === */
+            .input-vivid {
+                background: rgba(255,255,255,0.9);
+                border: 1.5px solid var(--border);
+                color: var(--text-primary);
+                transition: all 0.2s ease;
+                box-shadow: var(--shadow-xs);
+            }
+            .input-vivid:focus {
+                border-color: var(--primary);
+                box-shadow: 0 0 0 3px rgba(99,102,241,0.12), var(--shadow-sm);
+                background: white;
+                outline: none;
+            }
+            .input-vivid::placeholder { color: #9ca3af; }
+
+            /* === GRADIENT TEXT === */
+            .gradient-text {
+                background: linear-gradient(135deg, var(--primary) 0%, var(--violet) 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+
+            /* === GRADIENT BG === */
+            .gradient-bg {
+                background: linear-gradient(135deg, var(--primary) 0%, var(--violet) 100%);
+            }
+
+            /* === BADGE === */
+            .badge-vivid {
+                background: rgba(99,102,241,0.08);
+                border: 1px solid rgba(99,102,241,0.2);
+                color: var(--primary);
+                backdrop-filter: blur(4px);
+            }
+
+            /* === ORB DECORATION === */
+            .orb {
+                border-radius: 50%;
+                filter: blur(60px);
+                position: absolute;
+                pointer-events: none;
+            }
+
+            /* Override legacy navbar */
+            .navbar { display: none !important; }
+
+            /* Scrollbar */
+            ::-webkit-scrollbar { width: 6px; }
+            ::-webkit-scrollbar-track { background: transparent; }
+            ::-webkit-scrollbar-thumb { background: rgba(99,102,241,0.3); border-radius: 3px; }
+        </style>
+
+</head>
+<body>
+    <app-root></app-root>
+  
+     <script src="../../../unicons.iconscout.com/release/v4.0.0/script/monochrome/bundle.js"></script>
+     <script src="assets/libs/%40popperjs/core/umd/popper.min.js"></script>
+     <script src="assets/libs/simplebar/simplebar.min.js"></script>
+
+
+    <script src="assets/js/pages/switcher.js"></script>
+    
+        <script src="assets/libs/choices.js/public/assets/scripts/choices.min.js"></script>
+
+        <script src="assets/js/pages/job-list.init.js"></script>
+    
+        <script src="assets/js/pages/dropdown%26modal.init.js"></script>
+
+        <!-- Swiper Js -->
+            <script src="assets/libs/swiper/swiper-bundle.min.js"></script>
+            <script src="assets/js/pages/swiper.init.js"></script>
+
+        <script src="assets/js/pages/nav%26tabs.js"></script>
+
+        <script src="assets/js/app.js"></script>
+         <script>document.write(new Date().getFullYear())</script>
+         <script src="assets/js/pages/counter.init.js"></script>
+         <script src="assets/js/pages/blog-details.init.js"></script>
+
+</body>
+</html>

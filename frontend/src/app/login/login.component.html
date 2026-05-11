@@ -1,0 +1,48 @@
+<!-- Vivid Login Page -->
+<div style="min-height:100vh;background:var(--bg-base);display:flex;align-items:center;justify-content:center;padding:24px;position:relative;overflow:hidden;">
+    <!-- Orbs -->
+    <div class="orb" style="width:500px;height:500px;background:rgba(99,102,241,0.12);top:-200px;left:-150px;"></div>
+    <div class="orb" style="width:350px;height:350px;background:rgba(139,92,246,0.1);bottom:-100px;right:-80px;"></div>
+    <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(99,102,241,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(99,102,241,0.05) 1px,transparent 1px);background-size:40px 40px;pointer-events:none;"></div>
+
+    <div style="position:relative;width:100%;max-width:400px;">
+        <!-- Logo -->
+        <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:32px;">
+            <div style="width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#6366f1,#8b5cf6);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(99,102,241,0.4);">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </div>
+            <span style="font-size:18px;font-weight:800;color:#1e1b4b;letter-spacing:-0.5px;">LostAndFound</span>
+        </div>
+
+        <!-- Card -->
+        <div style="background:rgba(255,255,255,0.85);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,0.9);border-radius:24px;padding:36px;box-shadow:0 20px 60px rgba(99,102,241,0.18),0 4px 12px rgba(0,0,0,0.06),inset 0 1px 0 rgba(255,255,255,1);">
+
+            <div style="margin-bottom:28px;">
+                <h1 style="font-size:22px;font-weight:800;color:#1e1b4b;letter-spacing:-0.3px;margin-bottom:6px;">Bon retour !</h1>
+                <p style="font-size:13px;color:#9ca3af;">Entrez vos identifiants pour continuer.</p>
+            </div>
+
+            <form (ngSubmit)="login()" [formGroup]="loginForm" style="display:flex;flex-direction:column;gap:16px;">
+
+                <div style="display:flex;flex-direction:column;gap:6px;">
+                    <label style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#6366f1;">Email</label>
+                    <input type="email" formControlName="email" placeholder="nom@exemple.com" class="input-vivid" style="padding:12px 14px;border-radius:12px;font-size:13px;width:100%;">
+                </div>
+
+                <div style="display:flex;flex-direction:column;gap:6px;">
+                    <label style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#6366f1;">Mot de passe</label>
+                    <input type="password" formControlName="mdp" placeholder="••••••••" class="input-vivid" style="padding:12px 14px;border-radius:12px;font-size:13px;width:100%;">
+                </div>
+
+                <button type="submit" class="btn-primary" style="padding:13px;border-radius:12px;font-size:14px;font-weight:700;cursor:pointer;margin-top:4px;width:100%;">
+                    Se connecter
+                </button>
+            </form>
+        </div>
+
+        <p style="text-align:center;font-size:13px;color:#9ca3af;margin-top:20px;">
+            Pas encore de compte ?
+            <a href="/register" style="font-weight:700;color:#6366f1;text-decoration:none;">S'inscrire</a>
+        </p>
+    </div>
+</div>

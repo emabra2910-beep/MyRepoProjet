@@ -1,0 +1,134 @@
+<app-header></app-header>
+
+<main style="min-height:100vh;background:var(--bg-base);padding:40px 0 80px;overflow:hidden;">
+
+    <!-- Hero Banner -->
+    <section style="position:relative;padding:60px 0 50px;overflow:hidden;">
+        <div class="orb" style="width:500px;height:500px;background:rgba(99,102,241,0.1);top:-200px;right:-150px;"></div>
+        <div class="orb" style="width:300px;height:300px;background:rgba(139,92,246,0.08);bottom:-80px;left:-80px;"></div>
+        <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(99,102,241,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(99,102,241,0.05) 1px,transparent 1px);background-size:40px 40px;pointer-events:none;"></div>
+
+        <div style="position:relative;max-width:1200px;margin:0 auto;padding:0 1.5rem;">
+            <!-- Breadcrumb -->
+            <div style="display:flex;align-items:center;gap:6px;font-size:12px;color:#9ca3af;margin-bottom:24px;">
+                <a href="/" style="color:#6366f1;text-decoration:none;font-weight:500;">Accueil</a>
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+                <span>À propos</span>
+            </div>
+
+            <p style="font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6366f1;margin-bottom:12px;">Notre histoire</p>
+            <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:800;color:#1e1b4b;line-height:1.1;letter-spacing:-1px;margin-bottom:16px;">
+                À propos de<br><span class="gradient-text">LostAndFound</span>
+            </h1>
+            <p style="font-size:15px;color:#6b7280;max-width:520px;line-height:1.75;">
+                Une plateforme bâtie sur la confiance, la solidarité et la technologie au service du quotidien.
+            </p>
+        </div>
+    </section>
+
+    <div style="max-width:1200px;margin:0 auto;padding:0 1.5rem;">
+
+        <!-- Mission + Image Grid -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:24px;">
+
+            <!-- Mission card -->
+            <div class="card-vivid" style="border-radius:24px;padding:36px;grid-column:1;position:relative;overflow:hidden;">
+                <div style="position:absolute;top:-30px;right:-30px;width:120px;height:120px;border-radius:50%;background:rgba(99,102,241,0.06);pointer-events:none;"></div>
+                <div style="width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#6366f1,#8b5cf6);display:flex;align-items:center;justify-content:center;margin-bottom:20px;box-shadow:0 6px 16px rgba(99,102,241,0.35);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                </div>
+                <h2 style="font-size:18px;font-weight:800;color:#1e1b4b;margin-bottom:14px;">Notre mission</h2>
+                <p style="font-size:13px;color:#6b7280;line-height:1.8;margin-bottom:12px;">
+                    Lost & Found est une plateforme simple et intelligente qui aide les personnes à signaler des objets perdus et à retrouver des objets trouvés.
+                </p>
+                <p style="font-size:13px;color:#6b7280;line-height:1.8;">
+                    Les utilisateurs peuvent facilement publier des détails, parcourir les annonces et entrer en contact pour récupérer leurs biens — gratuitement et sans friction.
+                </p>
+            </div>
+
+            <!-- Stats card -->
+            <div style="display:flex;flex-direction:column;gap:16px;">
+                <div class="card-vivid" style="border-radius:20px;padding:24px 28px;display:flex;align-items:center;gap:16px;">
+                    <div style="width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,#6366f1,#8b5cf6);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 6px 16px rgba(99,102,241,0.3);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <div>
+                        <p style="font-size:26px;font-weight:800;color:#1e1b4b;letter-spacing:-0.5px;">12 000+</p>
+                        <p style="font-size:12px;color:#9ca3af;font-weight:500;">Membres actifs</p>
+                    </div>
+                </div>
+                <div class="card-vivid" style="border-radius:20px;padding:24px 28px;display:flex;align-items:center;gap:16px;">
+                    <div style="width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,#10b981,#6366f1);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 6px 16px rgba(16,185,129,0.3);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                    </div>
+                    <div>
+                        <p style="font-size:26px;font-weight:800;color:#1e1b4b;letter-spacing:-0.5px;">3 400+</p>
+                        <p style="font-size:12px;color:#9ca3af;font-weight:500;">Objets restitués</p>
+                    </div>
+                </div>
+                <div class="card-vivid" style="border-radius:20px;padding:24px 28px;display:flex;align-items:center;gap:16px;">
+                    <div style="width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,#f59e0b,#8b5cf6);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 6px 16px rgba(245,158,11,0.3);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <div>
+                        <p style="font-size:26px;font-weight:800;color:#1e1b4b;letter-spacing:-0.5px;">98%</p>
+                        <p style="font-size:12px;color:#9ca3af;font-weight:500;">Taux de satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Values row -->
+        <div style="margin-bottom:24px;">
+            <p style="font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6366f1;margin-bottom:8px;">Ce qui nous guide</p>
+            <h2 style="font-size:22px;font-weight:800;color:#1e1b4b;margin-bottom:20px;letter-spacing:-0.3px;">Nos valeurs</h2>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
+
+                <div class="card-vivid" style="border-radius:20px;padding:24px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:-20px;right:-20px;width:80px;height:80px;border-radius:50%;background:rgba(99,102,241,0.05);pointer-events:none;"></div>
+                    <div style="width:36px;height:36px;border-radius:10px;background:rgba(99,102,241,0.1);display:flex;align-items:center;justify-content:center;margin-bottom:14px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                    </div>
+                    <h3 style="font-size:14px;font-weight:700;color:#1e1b4b;margin-bottom:8px;">Communauté</h3>
+                    <p style="font-size:12px;color:#9ca3af;line-height:1.7;">Chaque annonce publiée aide quelqu'un à retrouver un objet qui a de la valeur pour eux.</p>
+                </div>
+
+                <div class="card-vivid" style="border-radius:20px;padding:24px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:-20px;right:-20px;width:80px;height:80px;border-radius:50%;background:rgba(16,185,129,0.05);pointer-events:none;"></div>
+                    <div style="width:36px;height:36px;border-radius:10px;background:rgba(16,185,129,0.1);display:flex;align-items:center;justify-content:center;margin-bottom:14px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>
+                    </div>
+                    <h3 style="font-size:14px;font-weight:700;color:#1e1b4b;margin-bottom:8px;">Simplicité</h3>
+                    <p style="font-size:12px;color:#9ca3af;line-height:1.7;">Une interface épurée pour que n'importe qui puisse publier ou rechercher en quelques secondes.</p>
+                </div>
+
+                <div class="card-vivid" style="border-radius:20px;padding:24px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:-20px;right:-20px;width:80px;height:80px;border-radius:50%;background:rgba(245,158,11,0.05);pointer-events:none;"></div>
+                    <div style="width:36px;height:36px;border-radius:10px;background:rgba(245,158,11,0.1);display:flex;align-items:center;justify-content:center;margin-bottom:14px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3 style="font-size:14px;font-weight:700;color:#1e1b4b;margin-bottom:8px;">Confiance</h3>
+                    <p style="font-size:12px;color:#9ca3af;line-height:1.7;">Un espace sécurisé où les échanges sont transparents et bienveillants.</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- CTA Banner -->
+        <div style="border-radius:24px;background:linear-gradient(135deg,#6366f1 0%,#8b5cf6 100%);padding:48px 40px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px;box-shadow:0 20px 60px rgba(99,102,241,0.4);position:relative;overflow:hidden;">
+            <div style="position:absolute;top:-40px;right:-40px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,0.07);pointer-events:none;"></div>
+            <div style="position:absolute;bottom:-50px;left:30%;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,0.05);pointer-events:none;"></div>
+            <div style="position:relative;">
+                <h3 style="font-size:22px;font-weight:800;color:white;margin-bottom:8px;letter-spacing:-0.3px;">Rejoignez la communauté</h3>
+                <p style="font-size:13px;color:rgba(255,255,255,0.75);">Créez votre compte gratuitement et commencez dès maintenant.</p>
+            </div>
+            <a href="/register" style="position:relative;padding:13px 28px;border-radius:12px;background:rgba(255,255,255,0.15);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.3);color:white;text-decoration:none;font-size:14px;font-weight:700;display:inline-flex;align-items:center;gap:8px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.25);transition:all 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.25)'" onmouseout="this.style.background='rgba(255,255,255,0.15)'">
+                Créer un compte
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+        </div>
+
+    </div>
+</main>
+
+<app-footer></app-footer>

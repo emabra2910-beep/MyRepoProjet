@@ -1,0 +1,130 @@
+<!doctype html><html class="fixed">
+	
+<head>
+		<!-- Basic -->
+		<meta charset="UTF-8">
+		<title>Basic Tables | Porto Admin - Responsive HTML5 Template</title>
+		<meta name="keywords" content="HTML5 Admin Template" />
+		<meta name="description" content="Porto Admin - Responsive HTML5 Template">
+		<meta name="author" content="okler.net">
+		<!-- Mobile Metas -->
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+		<!-- Web Fonts  -->		
+		<link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800|Shadows+Into+Light" rel="stylesheet" type="text/css">
+	</head>
+	<body>
+		<section class="body">
+			<!-- start: header -->
+			<app-header></app-header>
+			<!-- end: header -->
+			<div class="inner-wrapper">
+				<!-- start: sidebar -->
+				<app-menu></app-menu>
+				<!-- end: sidebar -->
+				<section role="main" class="content-body card-margin">
+					
+					<!-- start: page -->
+						<div class="row">
+							<div class="col-lg-12">
+								<section class="card">
+									
+									<div class="card-body">
+										<table class="table table-responsive-md mb-0">
+											<thead>
+												<tr>
+													<th>ID</th>
+													<th>Nom</th>
+													<th>Prenom</th>
+													<th>Email</th>
+													<th>Role</th>
+													<th>Action</th>
+												</tr>
+											</thead>
+											<tbody>
+												<tr *ngFor="let admin of listeAdmin">
+													<td>{{admin.id}}</td>
+													<td>{{admin.nom}}</td>
+													<td>{{admin.prenom}}</td>
+													<td>{{admin.email}}</td>
+													<td>{{admin.role}}</td>
+													<td><a href="/modifieradmin/{{admin.id}}" type="submit" class="btn btn-success">Modifier</a>
+                                                        <button type="submit" class="btn btn-danger" (click)="DeleteAdmin(admin)">Supprimer</button>
+													</td>
+												</tr>
+											</tbody>
+										</table>
+									</div>
+								</section>
+							</div>
+							
+						</div>
+						
+				</section>
+			</div>
+			<aside id="sidebar-right" class="sidebar-right">
+				<div class="nano">
+					<div class="nano-content">
+						<a href="#" class="mobile-close d-md-none">
+							Collapse <i class="fas fa-chevron-right"></i>
+						</a>
+						<div class="sidebar-right-wrapper">
+							<div class="sidebar-widget widget-calendar">
+								<h6>Upcoming Tasks</h6>
+								<div data-plugin-datepicker data-plugin-skin="dark"></div>
+								<ul>
+									<li>
+										<time datetime="2023-04-19T00:00+00:00">04/19/2023</time>
+										<span>Company Meeting</span>
+									</li>
+								</ul>
+							</div>
+							<div class="sidebar-widget widget-friends">
+								<h6>Friends</h6>
+								<ul>
+									<li class="status-online">
+										<figure class="profile-picture">
+											<img src="img/%21sample-user.jpg" alt="Joseph Doe" class="rounded-circle">
+										</figure>
+										<div class="profile-info">
+											<span class="name">Joseph Doe Junior</span>
+											<span class="title">Hey, how are you?</span>
+										</div>
+									</li>
+									<li class="status-online">
+										<figure class="profile-picture">
+											<img src="img/%21sample-user.jpg" alt="Joseph Doe" class="rounded-circle">
+										</figure>
+										<div class="profile-info">
+											<span class="name">Joseph Doe Junior</span>
+											<span class="title">Hey, how are you?</span>
+										</div>
+									</li>
+									<li class="status-offline">
+										<figure class="profile-picture">
+											<img src="img/%21sample-user.jpg" alt="Joseph Doe" class="rounded-circle">
+										</figure>
+										<div class="profile-info">
+											<span class="name">Joseph Doe Junior</span>
+											<span class="title">Hey, how are you?</span>
+										</div>
+									</li>
+									<li class="status-offline">
+										<figure class="profile-picture">
+											<img src="img/%21sample-user.jpg" alt="Joseph Doe" class="rounded-circle">
+										</figure>
+										<div class="profile-info">
+											<span class="name">Joseph Doe Junior</span>
+											<span class="title">Hey, how are you?</span>
+										</div>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</aside>
+		</section>
+		<!-- Vendor -->
+		</body>
+
+ </html>
